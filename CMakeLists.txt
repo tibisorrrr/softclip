@@ -25,11 +25,11 @@ juce_add_plugin(SoftClip
   VST3_CATEGORIES Fx Distortion)
 
 target_sources(SoftClip PRIVATE
-  Source/ClipperDSP.h
-  Source/PluginProcessor.h
-  Source/PluginProcessor.cpp
-  Source/PluginEditor.h
-  Source/PluginEditor.cpp)
+  ClipperDSP.h
+  PluginProcessor.h
+  PluginProcessor.cpp
+  PluginEditor.h
+  PluginEditor.cpp)
 
 target_compile_definitions(SoftClip PUBLIC
   JUCE_WEB_BROWSER=0
